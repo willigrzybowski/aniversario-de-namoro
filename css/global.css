@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.flex{
+    display: flex;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+@keyframes hiddenShow {
+    from {
+    opacity: 0.5;
+    filter: blur(2px);
+    transform: rotate(-0.05turn) scale(0.1);
+    transition: all 1s;
+    }
+
+    to {
+    opacity: 1;
+    transform: rotate(0.0turn) scale(1);
+    filter: blur(0);
+    }
+}
+
+@keyframes rotateRL {
+    from{
+        transform: rotate(-1.02turn)
+    }
+
+    20%{
+        transform: rotate(-0.5turn);
+    }
+
+    80%{
+        transform: rotate(-0.1turn)
+    }
+
+    to {
+        transform: rotate(0.02turn) translate(-10px)
+}
+}
+
+@keyframes surge {
+    from {
+        transform: scale(0.25);
+        opacity: 0;
+        filter: blur(5px);
+        transition: all 1s;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+        filter: blur(0);
+    }
+}

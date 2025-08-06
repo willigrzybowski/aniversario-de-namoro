@@ -1,0 +1,358 @@
+
+
+h1, h2{
+    font-family: 'Press Start 2P';
+    font-weight: normal;
+}
+
+h1{
+    font-size: 65px; /*45pt sm*/
+}
+
+h2{
+    font-size: 20px; /*16pt sm*/
+    color: #FFF;
+}
+
+p,a{
+    font-family: 'Pixelify Sans';
+    letter-spacing: 1px;
+    font-size: 14pt;
+}
+
+.a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #FF1457;
+    gap: 15px;
+    padding: 1rem;
+}
+
+.b{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-around;
+    height: 100vh;
+    background-color: #2B2C30;
+    gap: 20px;
+    padding: 5rem;
+}
+
+#polaroid1{
+        animation: hiddenShow 2s linear;
+animation-timeline: view(); animation-range: entry 0% cover 40%; 
+    transform: rotate(0.0turn);
+    width: 270px;
+    height: auto;
+}
+
+#polaroid1.animate{
+        animation: rotateRL 2s forwards;
+        animation-iteration-count: 1;
+}
+
+#polaroid2{
+    width: 300px;
+    height: auto;
+    transform: rotate(0.02turn);
+}
+
+#polaroid2.animate{
+        animation: rotateRL 3s forwards;
+        animation-delay: 0.2s;
+        animation-iteration-count: 1;
+}
+
+.c{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #FF1457;
+}
+
+.d {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #2B2C30;
+    position: relative; 
+}
+
+#containerInicio{
+    background-color: #2B2C30; height:90%; width: 50%; padding: 3rem;
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    position: absolute;
+    cursor: pointer;
+}
+
+.subContInicio{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    right: 300%;
+    background-color: #FFF;
+    transition: 1s;
+    display: flex;
+    flex-direction: column;
+    align-items:    flex-start;
+    justify-content: flex-start;
+    gap: 2rem;
+    padding: 2rem;
+
+    & h1{
+        text-align: center;
+    }
+}
+
+.subContInicio.active{
+    right: 0;
+}
+
+.btnconferir{
+    position: relative;
+    
+    background: #2B2C30;
+    color: #60F0C0;
+    border: 2px solid #60F0C0;
+    padding: 10px 40px;
+    font-family: 'Press Start 2P', sans-serif;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: 0.5s;
+    
+}
+
+.btnconferir:hover{
+background: #60F0C0;
+color: #2B2C30;
+border: 2px solid #45af8c;
+}
+
+.btnconferirb{
+    position: relative;
+    
+    background: none;
+    color: #FF1457;
+    border: 2px solid #FF1457;
+    padding: 10px 40px;
+    font-family: 'Press Start 2P', sans-serif;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: 0.5s;
+    
+}
+
+.btnconferirb:hover{
+background: #FF1457;
+color: #2B2C30;
+border: 2px solid #cc0f45;
+}
+
+.img-carta {
+    width: 25%;
+    height: auto;
+    cursor: pointer;
+    z-index: 1;
+}
+
+
+.conteudo-proposta {
+    position: absolute;
+    top: 20%;
+    background-color: #FFF;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 50%;
+    height: 50%;
+    opacity: 0;
+    transform-origin: top;
+    transform: rotateX(-90deg); /* Começa dobrada */
+    transition: transform 0.6s ease, opacity 0.4s ease;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.conteudo-proposta.active {
+    opacity: 1;
+    transform: rotateX(0deg);
+}
+
+#sim, #nao {
+    bottom: 20px;
+    width: 100px;
+    height: 40px;
+    padding: 8px;
+    border: 2px solid #cc0f45;
+    background-color: #FF1457;
+    border-radius: 2px;
+    color: #FFF;
+    font-family: 'Pixelify Sans', sans-serif;
+    display: flex;
+    justify-content: space-around;
+
+}
+
+#sim {
+    position: absolute;
+    left: 20%;
+    top: 10%;
+    text-decoration: none;
+    font-size: 10pt;
+}
+
+#nao{
+    position: absolute;
+    left: 60%;
+    top: 10%;
+}
+
+#namoroDivLeft{
+    background-color: #2b2c30; display: flex; width: 50%; height: 100%; padding: 60px;
+}
+
+#namoroDivRight{
+    justify-content: center; align-items: center; width: 50%;
+}
+
+#btnBaixar {
+  animation: pulso 0.8s infinite ease-in-out;
+  transition: transform 0.1 s;
+}
+
+@keyframes pulso {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+
+@media (max-width: 768px) {
+
+    #polaroid1{
+        width: 150px
+    }
+
+    h1{
+        font-size: 45px; /*30pt sm*/
+    }
+    h2{
+        font-size: 16px; /*12pt sm*/
+    }
+    p{
+        font-size: 11pt;
+    }
+    .a{
+        height: 100vh;
+        padding: 0.5rem;
+    }
+    .b{
+        height: 100vh;
+        padding: 1rem;
+        flex-direction: column;
+        padding-top: 5rem;
+    }
+
+    #containerInicio{
+        width: 95%;
+        height: 75%;
+    }
+
+.conteudo-proposta {
+    width: 60%;
+    height: 60%;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+#sim {
+    left: 20%;
+    top: 10%;
+}
+
+#nao{
+    left: 20%;
+    top: 35%;
+}
+
+#containerbotao{
+    height: 100%;
+}
+
+#namoroDivLeft{
+    width: 100%;
+    height: 50%;
+    justify-content: center;
+    align-items: center;    
+    padding: 3rem;
+
+    & p {
+        font-size: 9pt;
+    }
+}
+
+#namoroDivRight{
+    width: 100%;
+    height: 50%;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#polaroid2{
+    width: 200px;
+    height: auto;
+}
+}
+
+.grid-container {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 10px;
+      padding: 20px;
+      width: 100%;
+      height: 100%;
+    }
+
+    .grid-item {
+      background-color: #cc0f45;
+      color: white;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      font-size: 1rem;
+      border-radius: 8px;
+      aspect-ratio: 1 / 1;
+      transition: background-color 0.3s;
+    }
+
+    .grid-item:hover {
+      background-color: #df0241;
+    }
+
+    @media (max-width: 768px) {
+      .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+      }
+        }
